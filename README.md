@@ -1,2 +1,2 @@
 # dsh-practice-calc
-测试 dns
+测试 dsn
